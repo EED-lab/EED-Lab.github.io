@@ -332,6 +332,15 @@ window.siteData = {
     {
       "year": "2026",
       "firstAuthor": true,
+      "authors": "Dong Gue Roe, Sung Hyeon Park, Haim Kwon, Sang Young Jeong, Ji Hyun Jung, Han Young Woo, Jeong Ho Cho",
+      "title": "Toward Analog–Digital Reconfigurability through Ion Selectivity of Zwitterionic Conjugated Polyelectrolyte",
+      "journal": "ACS Nano",
+      "link": "https://doi.org/10.1021/acsnano.6c11289",
+      "hanyangPeriod": "after"
+    },
+    {
+      "year": "2026",
+      "firstAuthor": true,
       "authors": "Dong Un Lim+, Dong Gue Roe+, Yoon Young Choi, Min Sung Kim, Youngjae Yoo, Moon Sung Kang, Seongchan Kim, Sae Byeok Jo, Jeong Ho Cho",
       "title": "Multi-threshold synaptic transistor for an artificial sensory-pain integrated receptor",
       "journal": "Materials Horizons",
