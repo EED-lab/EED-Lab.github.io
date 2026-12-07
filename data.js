@@ -215,7 +215,7 @@ window.siteData = {
         "name": "주동천 (Dongcheon Joo)",
         "role": "Undergraduate",
         "period": "Join the group: 2026.09",
-        "topic": "Neuromorphic Device",
+        "topic": "Neuromorphic device",
         "email": "wnehdcjs118@hanyang.ac.kr",
         "photo": ""
       },
@@ -231,7 +231,7 @@ window.siteData = {
         "name": "이기훈 (Lee Keehoon)",
         "role": "Undergraduate",
         "period": "Join the group: 2026.09",
-        "topic": "Neuromorphic computing",
+        "topic": "Neuromorphic device",
         "email": "nooheek34@hanyang.ac.kr",
         "photo": "assets/students/lee-keehoon.jpg"
       },
@@ -250,6 +250,14 @@ window.siteData = {
         "topic": "Post silicon device & system",
         "email": "grimm041220@hanyang.ac.kr",
         "photo": "assets/students/kim-chan.jpg"
+      },
+      {
+        "name": "엄서연 (Eom Seoyeon)",
+        "role": "Undergraduate",
+        "period": "Join the group: 2026.09",
+        "topic": "Neuromorphic device",
+        "email": "luna03030812@hanyang.ac.kr",
+        "photo": ""
       }
     ],
     "alumni": [],

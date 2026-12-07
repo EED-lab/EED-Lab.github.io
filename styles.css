@@ -1738,14 +1738,22 @@ body[data-page="home"] .notice-copyright {
   font-size: 26px;
   font-weight: 750;
   line-height: 1.15;
+  text-decoration: none;
 }
 
-.students-page .member-name span {
+.students-page .member-name-local {
+  text-decoration: underline 2px;
+  text-underline-offset: 4px;
+}
+
+.students-page .member-name [lang="en"] {
   display: block;
   margin-top: 4px;
+  text-decoration: underline 1px currentColor;
+  text-underline-offset: 3px;
 }
 
-.students-page .member-card :is(.member-name span, .member-period, .research small, .contact-line) {
+.students-page .member-card :is(.member-name span:where([lang="en"]), .member-period, .research small, .contact-line) {
   color: var(--muted);
   font-size: 16px;
   font-weight: 400;

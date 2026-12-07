@@ -473,7 +473,10 @@ const renderMembers = () => {
         `;
         const isStudent = memberType === "student";
         const fullName = escapeHtml(member.name || "New Member");
-        const name = isStudent ? fullName.replace(/ (\([^()]+\))$/, ' <span lang="en">$1</span>') : fullName;
+        const [, localName, englishName] = isStudent ? (fullName.match(/^(.+) (\([^()]+\))$/) || []) : [];
+        const name = isStudent
+          ? `<span class="member-name-local">${localName || fullName}</span>${englishName ? ` <span lang="en">${englishName}</span>` : ""}`
+          : fullName;
         const topic = escapeHtml(member.topic || "");
         const research = isStudent
           ? `<p class="research"><small>Research Area</small>${topic.replace(/^Research Area:\s*/i, "")}</p>`
@@ -1141,7 +1144,7 @@ const applyStoredRichTextOverrides = () => {
 
 const registerInlineTextTargets = () => {
   const page = pageSlug();
-  document.querySelectorAll("main h1, main h2, main h3, main h4, main h5, main h6, main p, main li, main a, main em, main strong, main span").forEach((element, index) => {
+  document.querySelectorAll("main h1, main h2, main h3, main h4, main h5, main h6, main p, main li, main a, main em, main strong, main span:not(.member-name-local)").forEach((element, index) => {
     if (!element.textContent.trim() || element.closest("button, input, select, textarea, .menu-button")) return;
     if (!element.dataset.dragKey) element.dataset.dragKey = `inline_${page}_${index + 1}`;
     if (previewMode && editorControlsMode) enableRichTextTarget(element);
